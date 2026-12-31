@@ -16,7 +16,7 @@ I'm a software engineer with **9+ years of development experience** and a backgr
       <p>End-to-end educational fraud-scoring prototype with temporal evaluation, a prediction API and an alert-review dashboard. Compared CatBoost, LightGBM and logistic regression.</p>
       <p><b>590,540 transactions</b> · <b>62.87% validation AP</b> · Held-out recall 59.55%, precision 36.75%.</p>
       <p><code>Python</code> <code>CatBoost</code> <code>FastAPI</code> <code>Streamlit</code></p>
-      <p><a href="https://github.com/ebarquin/fraud-detection">Source &amp; methodology</a> · <a href="https://www.kaggle.com/competitions/ieee-fraud-detection/discussion/774790">Kaggle</a></p>
+      <p><a href="https://ebarquin.github.io/fraud-detection/">Case study</a> · <a href="https://github.com/ebarquin/fraud-detection">Source &amp; methodology</a> · <a href="https://www.kaggle.com/competitions/ieee-fraud-detection/discussion/774790">Kaggle</a></p>
     </td>
   </tr>
   <tr>
